@@ -2,286 +2,718 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>John Britto · Full-Stack Developer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>John Britto | Flutter Developer</title>
-<meta name="description" content="John Britto - Flutter and full-stack developer in Bengaluru. Mobile apps, websites, admin panels and custom software. 3+ years with Flutter, Dart, Node.js, ASP.NET, Angular, MySQL and MongoDB.">
-<meta property="og:title" content="John Britto | Flutter Developer">
-<meta property="og:description" content="Freelance mobile apps, websites and custom software. Flutter, Dart, Node.js, ASP.NET, Angular, MySQL.">
+<meta name="description" content="John Britto - Flutter and full-stack developer in Bengaluru. U-Trav customer app and admin panel, Shifter Driver, AgriVet, UB Kutumba, ERPs. Projects, experience and resume.">
+<meta name="author" content="John Britto">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://johnbritto73.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%230c1835%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2226%22%20fill%3D%22%23f05a28%22%3EJB%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="alternate" type="application/pdf" href="John_Britto_Resume.pdf" title="John Britto - Resume (PDF)">
+<link rel="alternate" type="text/plain" href="llms.txt" title="John Britto - plain-text profile">
 <meta property="og:type" content="profile">
+<meta property="og:title" content="John Britto - Full-Stack Developer">
+<meta property="og:description" content="Flutter and full-stack developer in Bengaluru with 3+ years of shipping apps for Android and iOS, backed by web admin panels, Node.js and ASP.NET APIs, and MySQL and MongoDB databases. Front-end developer on U-Trav, a ride-hailing platform live on Google Play and the App Store.">
+<meta property="og:url" content="https://johnbritto73.github.io/"><meta property="og:image" content="https://johnbritto73.github.io/img/driver-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "John Britto",
-  "jobTitle": "Flutter Developer",
-  "email": "mailto:johnbritto7322@gmail.com",
-  "telephone": "+91-8553117729",
-  "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN"},
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Sacred Heart College (Autonomous)"},
-  "url": "https://johnbritto73.github.io/",
-  "sameAs": ["https://github.com/JohnBritto73"],
-  "worksFor": {"@type": "Organization", "name": "Freelance"},
-  "knowsAbout": ["Flutter", "Dart", "Android", "iOS", "Node.js", "Next.js", "MongoDB", "ASP.NET", "REST API", "Angular", "MySQL", "Git", "Google Play deployment"]
-}
-</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"John Britto","jobTitle":"Full-Stack Developer","description":"Flutter and full-stack developer with 3+ years of experience building cross-platform Android and iOS apps, web admin panels and business software.","url":"https://johnbritto73.github.io/","email":"mailto:johnbritto7322@gmail.com","telephone":"+91 85531 17729","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://github.com/JohnBritto73"],"hasOccupation":{"@type":"Occupation","name":"Full-Stack Developer","skills":"Flutter, Dart, Android, iOS, custom widgets, responsive UI/UX, Next.js, React, TypeScript, Angular, HTML, CSS, Node.js, ASP.NET, REST API design and integration, MongoDB, MySQL, SQL, Git, GitHub, Swagger, Postman, Google Play Console, App Store releases, web hosting"},"knowsAbout":["Flutter","Dart","Android","iOS","Next.js","React","TypeScript","Angular","Node.js","ASP.NET","REST APIs","MongoDB","MySQL","Git","GitHub","Swagger","Postman","Google Play Console"],"subjectOf":{"@type":"DigitalDocument","name":"John Britto - Resume","url":"https://johnbritto73.github.io/John_Britto_Resume.pdf","encodingFormat":"application/pdf"}}</script>
 <style>
-:root{
-  --bg:#f7f8fb; --surface:#ffffff; --text:#14213d; --muted:#55607a; --line:#e3e7ef;
-  --accent:#1f4fd1; --accent-soft:#e8eefc; --chip:#eef1f6;
+:root {
+  /* U-Trav brand: navy #0c1835, orange #f05a28, white - plus their own tints only */
+  --navy: #0c1835;
+  --navy-2: #172852;
+  --navy-50: #eef2fb;
+  --orange: #f05a28;
+  --orange-50: #fff3ee;
+  --bg: #ffffff;
+  --bg-2: #f5f7fc;
+  --card: #ffffff;
+  --ink: #0c1835;
+  --ink-2: #4a5677;
+  --ink-3: #7d88a6;
+  --line: #e4e9f4;
+  --line-2: #d3dbec;
+  --radius: 22px;
+  --shadow: 0 1px 2px rgba(12,24,53,.05), 0 12px 32px -14px rgba(12,24,53,.18);
+  --shadow-lg: 0 2px 6px rgba(12,24,53,.06), 0 30px 60px -24px rgba(12,24,53,.3);
+  --sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0d1220; --surface:#151c2e; --text:#e8ecf5; --muted:#9aa6bf; --line:#26304a;
-    --accent:#7aa2ff; --accent-soft:#1c2846; --chip:#1d2539;
-  }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+h1, h2, h3 { margin: 0; line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 68rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 99; background: var(--orange); color: #fff; padding: .5rem 1rem; border-radius: 8px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ic { width: 1.3rem; height: 1.3rem; flex: none; }
+.ic--sm { width: 1rem; height: 1rem; }
+.grad-text, .hero__title em { font-style: normal; color: var(--orange); }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: .5rem; padding: .72rem 1.25rem; border-radius: 999px; font-weight: 700; font-size: .92rem; text-decoration: none; border: 1px solid transparent; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, color .18s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-2px); }
+.btn--solid { background: var(--orange); color: #fff; box-shadow: 0 12px 28px -12px rgba(240,90,40,.6); }
+.btn--solid:hover { box-shadow: 0 18px 36px -12px rgba(240,90,40,.7); }
+.btn--ghost { background: #fff; border-color: var(--line-2); color: var(--ink); box-shadow: var(--shadow); }
+.btn--ghost:hover { border-color: var(--orange); color: var(--orange); }
+.btn--lg { padding: .9rem 1.5rem; font-size: 1rem; }
+.btn--sm { padding: .55rem 1rem; font-size: .85rem; }
+.link { display: inline-flex; align-items: center; gap: .4rem; color: var(--orange); text-decoration: none; font-weight: 700; font-size: .9rem; }
+.link:hover { text-decoration: underline; }
+
+/* nav */
+.nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.nav__row { display: flex; align-items: center; gap: 1rem; min-height: 4rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 800; }
+.brand__mark { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 12px; background: var(--navy); color: #fff; font-weight: 800; font-size: .85rem; box-shadow: inset 0 -3px 0 var(--orange); }
+.nav nav { margin-left: auto; min-width: 0; }
+.nav__links { list-style: none; display: flex; gap: .15rem; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
+.nav__links a { display: block; white-space: nowrap; padding: .45rem .8rem; border-radius: 999px; color: var(--ink-2); text-decoration: none; font-size: .92rem; font-weight: 600; transition: color .15s, background .15s; }
+.nav__links a:hover { color: var(--orange); background: var(--orange-50); }
+@media (max-width: 52rem) { .brand__name { display: none; } .nav__links a { padding: .4rem .55rem; font-size: .85rem; } }
+@media (max-width: 30rem) { .nav__cta { display: none; } }
+
+/* hero */
+.hero { position: relative; padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(600px 420px at 92% 12%, rgba(240,90,40,.12), transparent 60%),
+  linear-gradient(180deg, #f5f7fc, #fff); pointer-events: none; }
+.hero__glow { display: none; }
+.hero__grid { position: relative; display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 60rem) { .hero__grid { grid-template-columns: 1.1fr .9fr; } }
+.pill { display: inline-flex; align-items: center; gap: .55rem; padding: .4rem .9rem; border-radius: 999px; background: #fff; border: 1px solid var(--line-2); color: var(--ink-2); font-size: .85rem; font-weight: 600; box-shadow: var(--shadow); }
+.dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 0 rgba(240,90,40,.5); flex: none; }
+.hero__hi { margin-top: 1.5rem; font-size: 1.15rem; color: var(--ink-2); font-weight: 600; }
+.hero__title { margin-top: .45rem; font-size: clamp(2.2rem, 5.5vw, 3.7rem); font-weight: 800; letter-spacing: -.035em; }
+.hero__sub { margin-top: 1.2rem; max-width: 34rem; font-size: clamp(1rem, 1.6vw, 1.12rem); color: var(--ink-2); }
+.hero__cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
+.hero__social { display: flex; gap: .6rem; margin-top: 1.5rem; }
+.hero__social a { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 12px; background: #fff; border: 1px solid var(--line-2); color: var(--ink-2); box-shadow: var(--shadow); transition: color .15s, border-color .15s, transform .15s; }
+.hero__social a:hover { color: var(--orange); border-color: var(--orange); transform: translateY(-2px); }
+
+.hero__art { position: relative; height: 32rem; }
+.blob { position: absolute; border-radius: 50%; filter: blur(2px); }
+.blob--1 { width: 20rem; height: 20rem; right: 8%; top: 8%; background: var(--navy); opacity: 1; border-radius: 42% 58% 60% 40% / 45% 40% 60% 55%; }
+.blob--2 { width: 9rem; height: 9rem; left: 4%; bottom: 6%; background: var(--orange); opacity: 1; }
+.hphone { position: absolute; margin: 0; width: 12.5rem; padding: .45rem; border-radius: 2rem; background: var(--navy); box-shadow: var(--shadow-lg), 0 0 0 1px rgba(0,0,0,.05); }
+.hphone img { border-radius: 1.6rem; width: 100%; aspect-ratio: 9 / 18.5; object-fit: cover; object-position: top; background: #fff; }
+.hphone--back { left: 12%; top: 1.5rem; transform: rotate(-8deg); }
+.hphone--front { right: 10%; top: 4rem; transform: rotate(6deg); z-index: 1; }
+.float { position: absolute; z-index: 2; display: flex; align-items: center; gap: .65rem; padding: .6rem .85rem; border-radius: 16px; background: rgba(255,255,255,.92); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: var(--shadow-lg); }
+.float img { width: 2.3rem; height: 2.3rem; border-radius: 10px; }
+.float b { display: block; font-size: .88rem; }
+.float span { display: block; font-size: .72rem; color: var(--ink-2); }
+.float__ic { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 10px; background: var(--orange-50); color: var(--orange); }
+.float--a { top: .5rem; right: 0; }
+.float--b { bottom: 4.5rem; left: 0; }
+.float--c { bottom: .5rem; right: 6%; }
+@media (max-width: 59.99rem) { .hero__art { height: 27rem; max-width: 26rem; margin-inline: auto; width: 100%; } }
+@media (max-width: 30rem) {
+  .hero__art { height: 23rem; }
+  .hphone { width: 9.5rem; padding: .35rem; border-radius: 1.5rem; } .hphone img { border-radius: 1.2rem; }
+  .blob--1 { width: 13rem; height: 13rem; }
+  .float { padding: .45rem .6rem; } .float b { font-size: .78rem; } .float span { font-size: .65rem; } .float img, .float__ic { width: 1.9rem; height: 1.9rem; }
 }
-:root[data-theme="dark"]{
-  --bg:#0d1220; --surface:#151c2e; --text:#e8ecf5; --muted:#9aa6bf; --line:#26304a;
-  --accent:#7aa2ff; --accent-soft:#1c2846; --chip:#1d2539;
+
+.stats { list-style: none; margin: clamp(2rem, 5vw, 3rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; position: relative; }
+@media (min-width: 52rem) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.stats li { padding: 1.1rem 1.2rem; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.stats b { display: block; font-size: clamp(1.7rem, 4vw, 2.2rem); font-weight: 800; color: var(--orange); line-height: 1.15; }
+.stats span { color: var(--ink-2); font-size: .85rem; }
+
+/* marquee */
+.marquee { border-block: 1px solid var(--line); background: #fff; overflow: hidden; padding-block: 1rem; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee__track { display: flex; gap: 2.4rem; width: max-content; }
+.marquee span { font-weight: 700; font-size: .95rem; color: var(--ink-2); white-space: nowrap; display: inline-flex; align-items: center; gap: 2.4rem; }
+.marquee span::after { content: "✦"; color: var(--orange); font-size: .7rem; }
+
+/* sections */
+.sec { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.sec--alt { background: linear-gradient(180deg, var(--bg-2), var(--bg)); }
+.sec__head { max-width: 40rem; margin: 0 auto clamp(2rem, 5vw, 3rem); text-align: center; }
+.kicker { display: inline-flex; align-items: center; gap: .5rem; padding: .3rem .8rem; border-radius: 999px; background: var(--orange-50); color: var(--orange); font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; }
+.sec__head h2 { margin-top: .9rem; font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; }
+.sec__head p:not(.kicker) { margin-top: .8rem; color: var(--ink-2); font-size: 1.02rem; }
+.sec__head a { color: var(--orange); font-weight: 700; }
+.eyebrow { font-family: var(--mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
+.num { display: inline-grid; place-items: center; min-width: 2rem; height: 1.55rem; padding-inline: .45rem; border-radius: 8px; background: var(--navy); color: #fff; font-weight: 700; }
+
+/* "Things I've built": phone cards */
+.works { display: grid; gap: 1.5rem; max-width: 60rem; margin-inline: auto; }
+.work { display: grid; gap: 1.6rem; padding: clamp(1.1rem, 3vw, 1.75rem); border-radius: 28px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); transition: box-shadow .2s ease, transform .2s ease; }
+.work:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+@media (min-width: 46rem) { .work { grid-template-columns: 15.5rem minmax(0, 1fr); gap: 2rem; align-items: start; } }
+.work__phone { display: grid; justify-items: center; padding: 1.3rem 1rem 1rem; border-radius: 22px; background: var(--orange-50); position: relative; overflow: hidden; }
+.work:nth-child(even) .work__phone { background: var(--navy-50); }
+@media (min-width: 46rem) { .work__phone { position: sticky; top: 5.5rem; } }
+.device { width: 100%; max-width: 13rem; }
+.device__screen { padding: .42rem; border-radius: 2rem; background: var(--navy); box-shadow: 0 24px 40px -18px rgba(12,24,53,.45), 0 0 0 1px rgba(0,0,0,.06); }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 1.6rem; scrollbar-width: none; background: #fff; }
+.slides::-webkit-scrollbar { display: none; }
+.slides img { flex: 0 0 100%; width: 100%; aspect-ratio: 9 / 17; object-fit: cover; object-position: top; scroll-snap-align: center; }
+.device__nav { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-top: .8rem; }
+.arrow { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--line-2); background: #fff; color: var(--ink); font-size: 1.2rem; line-height: 1; cursor: pointer; display: grid; place-items: center; box-shadow: var(--shadow); }
+.arrow:hover { color: var(--orange); border-color: var(--orange); }
+.dots { display: inline-flex; gap: .35rem; }
+.dots i { width: .45rem; height: .45rem; border-radius: 999px; background: rgba(12,24,53,.2); transition: width .2s, background .2s; }
+.dots i.on { width: 1.2rem; background: var(--orange); }
+.work__title { margin-top: .7rem; font-size: clamp(1.5rem, 3vw, 1.95rem); font-weight: 800; }
+.work__title span { display: block; margin-top: .25rem; font-size: .58em; font-weight: 700; color: var(--orange); }
+.work__desc { margin-top: .8rem; color: var(--ink-2); }
+.kpis { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(6.3rem, 1fr)); gap: .55rem; }
+.kpis li { padding: .7rem .8rem; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); }
+.kpis b { display: block; font-size: 1.3rem; font-weight: 800; color: var(--orange); line-height: 1.2; }
+.kpis span { font-size: .76rem; color: var(--ink-2); line-height: 1.3; display: block; }
+@media (max-width: 30rem) { .kpis { grid-template-columns: 1fr 1fr; } }
+.myrole { margin-top: 1rem; padding: .85rem 1rem; border-radius: 14px; background: var(--orange-50); border: 1px solid #ffd9c7; font-size: .93rem; }
+.myrole b { display: block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); margin-bottom: .2rem; }
+.more { margin-top: .9rem; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+.more summary { cursor: pointer; padding: .7rem 1rem; font-weight: 700; font-size: .9rem; color: var(--ink); list-style: none; display: flex; align-items: center; justify-content: space-between; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "+"; font-size: 1.2rem; color: var(--orange); }
+.more[open] summary::after { content: "–"; }
+.ticks { list-style: none; margin: 0; padding: 0 1rem 1rem; display: grid; gap: .5rem; }
+.ticks li { position: relative; padding-left: 1.6rem; color: var(--ink-2); font-size: .92rem; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .3rem; width: 1.05rem; height: 1.05rem; border-radius: 50%; background: var(--orange-50) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f05a28' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / 62% no-repeat; }
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; margin: 1rem 0 0; padding: 0; }
+.chips li { font-size: .76rem; font-weight: 600; padding: .28rem .65rem; border-radius: 999px; background: var(--navy-50); color: var(--navy-2); }
+.chips--soft li { background: var(--bg); border: 1px solid var(--line); color: var(--ink-2); }
+.work__links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
+
+/* compact project cards */
+.pgrid { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.pcard { display: flex; flex-direction: column; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); overflow: hidden; box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease; }
+.pcard:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.pcard__art { height: 7rem; display: grid; place-items: center; position: relative; overflow: hidden; }
+.pcard__art::after { content: ""; position: absolute; width: 9rem; height: 9rem; border-radius: 50%; background: rgba(255,255,255,.18); right: -2rem; top: -3rem; }
+.pcard__art--0, .pcard__art--2 { background: var(--navy); }
+.pcard__art--1, .pcard__art--3 { background: var(--orange); }
+.ic--art { width: 3rem; height: 3rem; color: #fff; position: relative; z-index: 1; }
+.pcard__body { padding: 1.2rem 1.3rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+.pcard__title { margin-top: .5rem; font-size: 1.12rem; font-weight: 800; }
+.pcard__desc { margin-top: .5rem; color: var(--ink-2); font-size: .92rem; }
+.pcard .chips { margin-top: auto; padding-top: 1rem; }
+.pcard__links { margin-top: .8rem; }
+
+/* what I can do */
+.offers { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.offer { padding: 1.5rem; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease; }
+.offer:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.offer__ic { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 14px; background: var(--orange); color: #fff; }
+.offer:nth-child(even) .offer__ic { background: var(--navy); }
+.offer h3 { margin-top: 1rem; font-size: 1.1rem; font-weight: 800; }
+.offer p { margin-top: .45rem; color: var(--ink-2); font-size: .94rem; }
+
+/* timeline */
+.timeline { list-style: none; margin: 0 auto; padding: 0; position: relative; display: grid; gap: 1rem; max-width: 52rem; }
+.timeline::before { content: ""; position: absolute; left: .45rem; top: .6rem; bottom: .6rem; width: 3px; border-radius: 3px; background: var(--line-2); }
+.tl { position: relative; padding-left: 2.2rem; display: grid; gap: .4rem; }
+.tl::before { content: ""; position: absolute; left: 0; top: .5rem; width: 1rem; height: 1rem; border-radius: 50%; background: #fff; border: 3px solid var(--orange); }
+@media (min-width: 52rem) {
+  .tl { grid-template-columns: 10rem 1fr; gap: 1.2rem; }
+  .tl__date { padding-top: 1.15rem; }
+  .tl::before { top: 1.35rem; }
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:960px;margin:0 auto;padding:0 16px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
-nav .brand{font-weight:700;color:var(--text)}
-nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:14px}
-nav ul a{color:var(--muted)}
-header.hero{padding:72px 0 48px}
-.hero .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:16px}
-.hero h1{font-size:clamp(34px,6vw,52px);line-height:1.1;margin:0 0 8px}
-.hero .role{font-size:clamp(18px,3vw,22px);color:var(--muted);margin:0 0 20px}
-.hero p.lead{max-width:640px;margin:0 0 28px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--accent)}
-.btn.primary{background:var(--accent);color:#fff}
-:root[data-theme="dark"] .btn.primary{color:#0d1220}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{color:#0d1220}}
-.btn:hover{text-decoration:none;opacity:.9}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
-.fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-.fact b{display:block;font-size:20px}
-.fact span{color:var(--muted);font-size:13px}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h2{font-size:24px;margin:0 0 6px}
-.sub{color:var(--muted);margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
-.card h3{margin:0 0 4px;font-size:18px}
-.card .kind{color:var(--muted);font-size:13px;margin-bottom:10px}
-.card p{margin:0 0 14px;flex:1}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
-.chips li{background:var(--chip);border-radius:999px;padding:3px 10px;font-size:12.5px;color:var(--muted)}
-.play{font-weight:600;font-size:14px}
-.job{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
-.job .head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
-.job h3{margin:0;font-size:18px}
-.job .when{color:var(--muted);font-size:14px}
-.job .org{color:var(--muted);margin:2px 0 12px}
-.job ul{margin:0;padding-left:20px}
-.job li{margin-bottom:6px}
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.skills .card h3{font-size:15px;margin-bottom:10px}
-.skills .chips{margin:0}
-.edu{display:grid;gap:12px}
-.edu .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
-.edu .row span{color:var(--muted)}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.services .card h3{font-size:16px}
-.contact{background:var(--accent-soft);border-radius:16px;padding:28px;text-align:center;margin-bottom:40px}
-.contact h2{margin-bottom:8px}
-.contact .btns{justify-content:center;margin-top:18px}
-footer{color:var(--muted);font-size:13px;text-align:center;padding:24px 0 40px}
-@media (max-width:720px){
-  nav ul{display:none}
-  header.hero{padding:48px 0 32px}
-  .facts{grid-template-columns:repeat(2,1fr)}
-  .grid,.skills,.services{grid-template-columns:1fr}
+.tl__date { font-family: var(--mono); font-size: .76rem; color: var(--ink-3); }
+.tl__card { padding: 1.1rem 1.25rem; border-radius: 18px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.tl__card h3 { font-size: 1.08rem; font-weight: 800; }
+.tl__org { margin-top: .15rem; color: var(--orange); font-weight: 700; font-size: .92rem; }
+.tl__org span { color: var(--ink-3); font-weight: 500; }
+.tl__text { margin-top: .45rem; color: var(--ink-2); font-size: .94rem; }
+
+/* skills + credentials */
+.skgrid { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.sk { padding: 1.35rem; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.sk h3 { font-size: 1rem; font-weight: 800; }
+.sk .chips { margin-top: .8rem; }
+.creds { display: grid; gap: 1.1rem; margin-top: 1.1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.cred { padding: 1.35rem; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line); }
+.cred__ic { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 12px; background: #fff; color: var(--orange); box-shadow: var(--shadow); }
+.cred h3 { margin-top: .85rem; font-size: 1rem; font-weight: 800; }
+.cred ul { list-style: none; margin: .55rem 0 0; padding: 0; display: grid; gap: .4rem; }
+.cred li { color: var(--ink-2); font-size: .92rem; }
+
+/* contact */
+.cta { position: relative; overflow: hidden; text-align: center; padding: clamp(2.5rem, 7vw, 4.5rem) clamp(1.25rem, 5vw, 3.5rem); border-radius: 32px; background: var(--navy); color: #fff; box-shadow: 0 40px 80px -40px rgba(12,24,53,.6); }
+.cta::before, .cta::after { content: ""; position: absolute; border-radius: 50%; background: rgba(240,90,40,.16); }
+.cta::before { width: 18rem; height: 18rem; left: -6rem; top: -8rem; }
+.cta::after { width: 14rem; height: 14rem; right: -4rem; bottom: -7rem; }
+.cta > * { position: relative; }
+.cta .kicker { background: rgba(240,90,40,.2); color: #ffb08f; }
+.cta h2 { margin-top: 1rem; font-size: clamp(1.8rem, 4.5vw, 2.8rem); font-weight: 800; }
+.cta em { font-style: normal; color: var(--orange); }
+.cta > p:not(.kicker) { margin: 1rem auto 0; max-width: 34rem; color: rgba(255,255,255,.88); }
+.cta__row { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.8rem; }
+.cta__row .btn { white-space: normal; overflow-wrap: anywhere; }
+.cta .btn--solid { background: var(--orange); color: #fff; box-shadow: 0 14px 30px -12px rgba(0,0,0,.35); }
+.cta .btn--ghost { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.45); color: #fff; box-shadow: none; }
+.cta .btn--ghost:hover { border-color: #fff; color: #fff; }
+.cta__row--small { gap: 1.5rem; margin-top: 1.3rem; }
+.cta .link { color: #fff; }
+
+.foot { border-top: 1px solid var(--line); padding-block: 1.6rem; color: var(--ink-3); font-size: .85rem; }
+.foot__row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
+
+/* motion: content is always visible; animations only play from a start frame */
+@media (prefers-reduced-motion: no-preference) {
+  .dot { animation: pulse 2s infinite; }
+  .hero__text > * { animation: up .8s cubic-bezier(.2,.7,.3,1) both; }
+  .hero__text > :nth-child(2) { animation-delay: .06s; } .hero__text > :nth-child(3) { animation-delay: .12s; }
+  .hero__text > :nth-child(4) { animation-delay: .18s; } .hero__text > :nth-child(5) { animation-delay: .24s; } .hero__text > :nth-child(6) { animation-delay: .3s; }
+  .hphone--back { animation: bob 7s ease-in-out infinite; } .hphone--front { animation: bob 6s ease-in-out infinite .8s; }
+  .float--a { animation: bob 5s ease-in-out infinite .4s; } .float--b { animation: bob 5.5s ease-in-out infinite 1s; } .float--c { animation: bob 6s ease-in-out infinite 1.6s; }
+  .blob--1 { animation: morph 14s ease-in-out infinite; }
+  .marquee__track { animation: slide 40s linear infinite; }
+  .marquee:hover .marquee__track { animation-play-state: paused; }
+}
+@keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(240,90,40,0); } 100% { box-shadow: 0 0 0 0 rgba(240,90,40,0); } }
+@keyframes up { from { opacity: 0; transform: translateY(18px); } }
+@keyframes bob { 50% { translate: 0 -10px; } }
+@keyframes morph { 50% { border-radius: 58% 42% 40% 60% / 55% 60% 40% 45%; } }
+@keyframes slide { to { transform: translateX(calc(-50% - 1.2rem)); } }
+
+@media print {
+  .nav, .hero__art, .marquee, .hero__cta, .hero__social, .cta__row, .work__phone { display: none !important; }
+  .work { grid-template-columns: 1fr !important; box-shadow: none; }
+  .more { border: 0; } .more > ul { display: grid !important; }
+  * { box-shadow: none !important; }
 }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">John Britto</a>
-    <ul>
-      <li><a href="#projects">Projects</a></li>
+<header class="nav">
+  <div class="wrap nav__row">
+    <a class="brand" href="#top"><span class="brand__mark">JB</span><span class="brand__name">John Britto</span></a>
+    <nav aria-label="Sections"><ul class="nav__links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#hire">Hire me</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Technical skills</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
-    </ul>
+    </ul></nav>
+    <a class="btn btn--solid btn--sm nav__cta" href="John_Britto_Resume.pdf" target="_blank" rel="noopener noreferrer"><svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Resume</a>
   </div>
-</nav>
+</header>
 
-<main class="wrap" id="top">
-  <header class="hero">
-    <span class="tag">Available for freelance projects</span>
-    <h1>John Britto</h1>
-    <p class="role">Flutter &amp; Full-Stack Developer · Bengaluru, Karnataka</p>
-    <p class="lead">I build mobile apps, websites and custom software for businesses. 3+ years shipping cross-platform Flutter apps for Android and iOS, with Node.js and ASP.NET backends, web admin panels and MySQL / MongoDB databases. Apps live on Google Play.</p>
-    <div class="btns">
-      <a class="btn primary" href="mailto:johnbritto7322@gmail.com?subject=Project%20enquiry">Hire me</a>
-      <a class="btn" href="#projects">See my work</a>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>3+ yrs</b><span>Professional experience</span></div>
-      <div class="fact"><b>4 apps</b><span>Live on Google Play</span></div>
-      <div class="fact"><b>Android + iOS</b><span>One Flutter codebase</span></div>
-      <div class="fact"><b>Full stack</b><span>App, Node.js API, admin, database</span></div>
-    </div>
-  </header>
+<main id="main">
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <p class="sub">Apps on Google Play and business systems I have built.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Pooja Booking App</h3>
-        <div class="kind">Religious services app · Current project</div>
-        <p>An app for booking Hindu rituals and poojas. Devotees choose a pooja and book it online. I build and manage the app.</p>
-        <ul class="chips"><li>Flutter</li><li>Online booking</li><li>REST APIs</li></ul>
-      </article>
-      <article class="card">
-        <h3>AgriVet</h3>
-        <div class="kind">eCommerce mobile app · Live on Google Play</div>
-        <p>A marketplace for buying and selling agricultural products, with real-time location tracking, in-app calling, WhatsApp messaging and instant notifications between buyers and sellers.</p>
-        <ul class="chips"><li>Flutter</li><li>Maps &amp; location</li><li>Push notifications</li></ul>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.bloomsolution.agrivet" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a>
-      </article>
-      <article class="card">
-        <h3>Utrav</h3>
-        <div class="kind">Ride-booking app · Live on Google Play · Since Aug 2025</div>
-        <p>Customer app for booking rides: pickup and drop search, fare quotes, live ride tracking and notifications.</p>
-        <ul class="chips"><li>Flutter</li><li>Live tracking</li><li>REST APIs</li></ul>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.utrav.user" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a>
-      </article>
-      <article class="card">
-        <h3>Utrav Admin Panel</h3>
-        <div class="kind">Web admin dashboard · Since Aug 2025</div>
-        <p>The operations panel behind the Utrav ride platform: managing drivers and their documents, customers, rides, vehicle types and fares, driver passes, payments and service settings.</p>
-        <ul class="chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>MongoDB</li></ul>
-      </article>
-      <article class="card">
-        <h3>UB Kutumba (Udyami Bharat)</h3>
-        <div class="kind">Business networking app · Live on Google Play</div>
-        <p>An all-in-one business networking and community app for entrepreneurs. It connects them with each other and with business support, government schemes, training and community resources to help them grow.</p>
-        <ul class="chips"><li>Flutter</li><li>REST APIs</li><li>Community</li></ul>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.ub.kutumba" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a>
-      </article>
-      <article class="card">
-        <h3>CodeZen E-commerce</h3>
-        <div class="kind">Shopping app · Live on Google Play</div>
-        <p>A demo e-commerce shopping app with a modern design and a smooth shopping experience, showing what a store app for a retail business can look like.</p>
-        <ul class="chips"><li>Flutter</li><li>eCommerce</li><li>Android</li></ul>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.codezen.ecommerce.demo" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a>
-      </article>
-      <article class="card">
-        <h3>Gold Wholesale ERP</h3>
-        <div class="kind">Custom business software</div>
-        <p>A customised ERP for a gold wholesale business: billing, accounting and GST-compliant e-invoicing, with real-time transactions, financial reports and secure role-based workflows.</p>
-        <ul class="chips"><li>ASP.NET</li><li>Angular</li><li>MySQL</li><li>GST e-invoicing</li></ul>
-      </article>
-      <article class="card">
-        <h3>Help Desk</h3>
-        <div class="kind">Web &amp; mobile application</div>
-        <p>A role-based platform for managing company, client and employee data, with attendance tracking, leave management, task reporting and a real-time operations dashboard.</p>
-        <ul class="chips"><li>Flutter</li><li>ASP.NET</li><li>Angular</li><li>MySQL</li></ul>
-      </article>
-    </div>
-  </section>
-
-  <section id="services">
-    <h2>What I can build for you</h2>
-    <p class="sub">From idea to a published app.</p>
-    <div class="services">
-      <div class="card"><h3>Mobile apps</h3><p>Android and iOS apps from one Flutter codebase, published to Google Play.</p></div>
-      <div class="card"><h3>Websites &amp; web apps</h3><p>Angular front ends and hosted websites for your business.</p></div>
-      <div class="card"><h3>Custom software</h3><p>ERPs, admin dashboards and internal tools with Node.js or ASP.NET backends.</p></div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
-    <p class="sub">&nbsp;</p>
-    <div class="job">
-      <div class="head">
-        <h3>Software Developer</h3>
-        <span class="when">Present</span>
+  <section class="hero" id="top">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="pill"><span class="dot"></span> Available for projects · Bengaluru</p>
+        <p class="hero__hi">Hi, I'm John 👋</p>
+        <h1 class="hero__title">I build Flutter apps people <em>use every day</em> - and the dashboards behind them.</h1>
+        <p class="hero__sub">Flutter and full-stack developer in Bengaluru with 3+ years of shipping apps for Android and iOS, backed by web admin panels, Node.js and ASP.NET APIs, and MySQL and MongoDB databases. Front-end developer on U-Trav, a ride-hailing platform live on Google Play and the App Store.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid btn--lg" href="#work">See my work <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="mailto:johnbritto7322@gmail.com"><svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> Get in touch</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://github.com/JohnBritto73" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+          
+          <a href="mailto:johnbritto7322@gmail.com" aria-label="Email"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+        </div>
       </div>
-      <div class="org">US-based company · Remote</div>
-      <ul>
-        <li>Currently working as a developer for a US-based company.</li>
+      <div class="hero__art" aria-hidden="true">
+        <div class="blob blob--1"></div><div class="blob blob--2"></div>
+        <figure class="hphone hphone--back"><img src="img/rider-home.jpg" alt="" width="480" height="1000"></figure>
+        <figure class="hphone hphone--front"><img src="img/shifter-driver-online.jpg" alt="" width="480" height="1000"></figure>
+        <div class="float float--a"><img src="img/icon-shifter.png" alt="" width="40" height="40"><div><b>5 apps </b><span> live on Google Play</span></div></div>
+        <div class="float float--b"><span class="float__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><b>Android + iOS </b><span> one Flutter codebase</span></div></div>
+        <div class="float float--c"><span class="dot"></span><div><b>Live in production </b><span> U-Trav · Shifter</span></div></div>
+      </div>
+    </div>
+    <div class="wrap"><ul class="stats"><li><b>3+ years</b><span>Professional experience</span></li><li><b>5 apps</b><span>Live on Google Play</span></li><li><b>Android + iOS</b><span>From one Flutter codebase</span></li><li><b>Full stack</b><span>App, API, admin, database</span></li></ul></div>
+  </section>
+
+  <section class="marquee" aria-label="Tools I work with">
+    <div class="marquee__track"><span>Flutter</span><span>Dart</span><span>Android</span><span>iOS</span><span>Next.js</span><span>React</span><span>TypeScript</span><span>Angular</span><span>Node.js</span><span>ASP.NET</span><span>REST APIs</span><span>MongoDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>Swagger</span><span>Postman</span><span>Google Play Console</span><span aria-hidden="true">Flutter</span><span aria-hidden="true">Dart</span><span aria-hidden="true">Android</span><span aria-hidden="true">iOS</span><span aria-hidden="true">Next.js</span><span aria-hidden="true">React</span><span aria-hidden="true">TypeScript</span><span aria-hidden="true">Angular</span><span aria-hidden="true">Node.js</span><span aria-hidden="true">ASP.NET</span><span aria-hidden="true">REST APIs</span><span aria-hidden="true">MongoDB</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">Git</span><span aria-hidden="true">GitHub</span><span aria-hidden="true">Swagger</span><span aria-hidden="true">Postman</span><span aria-hidden="true">Google Play Console</span></div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="kicker">Selected work</p>
+        <h2>Things I've built and shipped</h2>
+        <p>Real products with real users - apps on Google Play, live websites and an online store.</p>
+      </div>
+      <div class="works">
+      <article class="work" id="p-1">
+        <div class="work__phone">
+          <div class="device" data-carousel>
+            <div class="device__screen">
+              <div class="slides" id="s1" tabindex="0" aria-label="U-Trav Customer screenshots">
+                <img src="img/rider-home.jpg" alt="U-Trav Customer - screen 1 of 3" loading="lazy" width="480" height="1000">
+                <img src="img/rider-choose.jpg" alt="U-Trav Customer - screen 2 of 3" loading="lazy" width="480" height="1000">
+                <img src="img/rider-outstation.jpg" alt="U-Trav Customer - screen 3 of 3" loading="lazy" width="480" height="1000">
+              </div>
+            </div>
+            <div class="device__nav">
+              <button type="button" class="arrow" data-dir="-1" aria-controls="s1" aria-label="Previous screen">‹</button>
+              <span class="dots"><i class="on"></i><i></i><i></i></span>
+              <button type="button" class="arrow" data-dir="1" aria-controls="s1" aria-label="Next screen">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="work__body">
+          <p class="eyebrow"><span class="num">01</span> 1US · Ride-hailing · 2026 - present</p>
+          <h3 class="work__title">U-Trav Customer<span>Customer App, Android and iOS</span></h3>
+          <p class="work__desc">The app people use to book local rides, rentals, airport transfers and outstation trips.</p>
+          <ul class="kpis"><li><b>Android + iOS</b><span>one Flutter codebase</span></li><li><b>Live</b><span>on both stores</span></li></ul>
+          <p class="myrole"><b>My role</b>I built the front end in Flutter and connected it to the live REST APIs with the backend team.</p>
+          <details class="more"><summary>What I built</summary><ul class="ticks"><li>Pickup and drop search, fare quotes, vehicle choice and booking.</li><li>Live ride tracking and notifications for every ride step.</li><li>One codebase for Android and iOS, released on Google Play and the App Store.</li></ul></details>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>Dart</li><li>REST APIs</li><li>Live tracking</li><li>Push notifications</li></ul>
+          <p class="work__links"><a class="btn btn--solid btn--sm" href="https://play.google.com/store/apps/details?id=com.utrav.user" target="_blank" rel="noopener noreferrer">Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a><a class="btn btn--ghost btn--sm" href="https://apps.apple.com/in/app/utrav/id6757431698" target="_blank" rel="noopener noreferrer">App Store <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="work" id="p-2">
+        <div class="work__phone">
+          <div class="device" data-carousel>
+            <div class="device__screen">
+              <div class="slides" id="s2" tabindex="0" aria-label="U-Trav Admin Panel screenshots">
+                <img src="img/web-admin-m.jpg" alt="U-Trav Admin Panel - screen 1 of 1" loading="lazy" width="480" height="1000">
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        <div class="work__body">
+          <p class="eyebrow"><span class="num">02</span> 1US · Ride-hailing · 2026 - present</p>
+          <h3 class="work__title">U-Trav Admin Panel<span>Web Dashboard</span></h3>
+          <p class="work__desc">The web dashboard that runs the platform: bookings, drivers and their documents, fleets, vehicle types, fares, passes and payments.</p>
+          <ul class="kpis"><li><b>Next.js</b><span>React · TypeScript</span></li><li><b>1 console</b><span>for the whole platform</span></li></ul>
+          <p class="myrole"><b>My role</b>I designed and built the front end, working with the Node.js and MongoDB backend.</p>
+          <details class="more"><summary>What I built</summary><ul class="ticks"><li>Designed and built the front end in Next.js, React and TypeScript.</li><li>Wired to the live REST API with the backend team.</li></ul></details>
+          <ul class="chips" aria-label="Tech stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>MongoDB</li></ul>
+          <p class="work__links"><a class="btn btn--solid btn--sm" href="https://admin.utrav.in/" target="_blank" rel="noopener noreferrer">Admin panel <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="work" id="p-3">
+        <div class="work__phone">
+          <div class="device" data-carousel>
+            <div class="device__screen">
+              <div class="slides" id="s3" tabindex="0" aria-label="Shifter Driver screenshots">
+                <img src="img/shifter-driver-online.jpg" alt="Shifter Driver - screen 1 of 3" loading="lazy" width="480" height="1000">
+                <img src="img/shifter-driver-request.jpg" alt="Shifter Driver - screen 2 of 3" loading="lazy" width="480" height="1000">
+                <img src="img/shifter-driver-earnings.jpg" alt="Shifter Driver - screen 3 of 3" loading="lazy" width="480" height="1000">
+              </div>
+            </div>
+            <div class="device__nav">
+              <button type="button" class="arrow" data-dir="-1" aria-controls="s3" aria-label="Previous screen">‹</button>
+              <span class="dots"><i class="on"></i><i></i><i></i></span>
+              <button type="button" class="arrow" data-dir="1" aria-controls="s3" aria-label="Next screen">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="work__body">
+          <p class="eyebrow"><span class="num">03</span> Shifter · Goods transport · 2026 - present</p>
+          <h3 class="work__title">Shifter Driver<span>Driver App for Goods Transport</span></h3>
+          <p class="work__desc">The partner app for Shifter, where drivers earn by delivering parcels and goods.</p>
+          <ul class="kpis"><li><b>1K+</b><span>downloads</span></li><li><b>2.0</b><span>live on Google Play</span></li></ul>
+          <p class="myrole"><b>My role</b>Driver app developer, working with a teammate on the backend.</p>
+          <details class="more"><summary>What I built</summary><ul class="ticks"><li>Go online, accept orders, navigate to pickup and drop, and track earnings.</li><li>Built in Flutter and connected to the live REST APIs.</li></ul></details>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>Dart</li><li>REST APIs</li></ul>
+          <p class="work__links"><a class="btn btn--solid btn--sm" href="https://play.google.com/store/apps/details?id=com.shifter.driverapp" target="_blank" rel="noopener noreferrer">Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="work" id="p-4">
+        <div class="work__phone">
+          <div class="device" data-carousel>
+            <div class="device__screen">
+              <div class="slides" id="s4" tabindex="0" aria-label="U-Trav Driver screenshots">
+                <img src="img/driver-home.jpg" alt="U-Trav Driver - screen 1 of 2" loading="lazy" width="480" height="1000">
+                <img src="img/driver-earnings.jpg" alt="U-Trav Driver - screen 2 of 2" loading="lazy" width="480" height="1000">
+              </div>
+            </div>
+            <div class="device__nav">
+              <button type="button" class="arrow" data-dir="-1" aria-controls="s4" aria-label="Previous screen">‹</button>
+              <span class="dots"><i class="on"></i><i></i></span>
+              <button type="button" class="arrow" data-dir="1" aria-controls="s4" aria-label="Next screen">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="work__body">
+          <p class="eyebrow"><span class="num">04</span> 1US · Ride-hailing · 2026 - present</p>
+          <h3 class="work__title">U-Trav Driver<span>Team Project, Android and iOS</span></h3>
+          <p class="work__desc">The app drivers use to accept rides, navigate and see their earnings.</p>
+          <ul class="kpis"><li><b>10K+</b><span>downloads</span></li></ul>
+          <p class="myrole"><b>My role</b>Team project. The driver app and backend are led by a teammate.</p>
+          
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>NestJS</li><li>MongoDB</li><li>Firebase</li></ul>
+          <p class="work__links"><a class="btn btn--solid btn--sm" href="https://play.google.com/store/apps/details?id=com.utrav.driver" target="_blank" rel="noopener noreferrer">Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a><a class="btn btn--ghost btn--sm" href="https://apps.apple.com/in/app/utrav-driver/id6757431561" target="_blank" rel="noopener noreferrer">App Store <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="work" id="p-5">
+        <div class="work__phone">
+          <div class="device" data-carousel>
+            <div class="device__screen">
+              <div class="slides" id="s5" tabindex="0" aria-label="U-Trav Website screenshots">
+                <img src="img/web-utrav-m.jpg" alt="U-Trav Website - screen 1 of 1" loading="lazy" width="480" height="1000">
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        <div class="work__body">
+          <p class="eyebrow"><span class="num">05</span> 1US · Ride-hailing · 2026</p>
+          <h3 class="work__title">U-Trav Website<span>Team Project</span></h3>
+          <p class="work__desc">The public website of the U-Trav platform: services, how it works and app downloads.</p>
+          <ul class="kpis"><li><b>utrav.in</b><span>live</span></li></ul>
+          <p class="myrole"><b>My role</b>Team project.</p>
+          
+          <ul class="chips" aria-label="Tech stack"><li>React</li><li>Vite</li><li>Responsive web</li></ul>
+          <p class="work__links"><a class="btn btn--solid btn--sm" href="https://utrav.in/" target="_blank" rel="noopener noreferrer">Visit utrav.in <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="more">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="kicker">More projects</p>
+        <h2>Apps on Google Play and business software</h2>
+      </div>
+      <div class="pgrid">
+      <article class="pcard">
+        <div class="pcard__art pcard__art--0"><img src="img/icon-agrivet.png" alt="" width="64" height="64" style="border-radius:16px"></div>
+        <div class="pcard__body">
+          <p class="eyebrow">eCommerce app · Google Play</p>
+          <h3 class="pcard__title">AgriVet</h3>
+          <p class="pcard__desc">A marketplace for buying and selling agricultural products, with real-time location tracking, in-app calling, WhatsApp messaging and instant notifications between buyers and sellers.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>Maps and location</li><li>Push notifications</li></ul>
+          <p class="pcard__links"><a class="link" href="https://play.google.com/store/apps/details?id=com.bloomsolution.agrivet" target="_blank" rel="noopener noreferrer">View on Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="pcard__art pcard__art--1"><img src="img/icon-kutumba.png" alt="" width="64" height="64" style="border-radius:16px"></div>
+        <div class="pcard__body">
+          <p class="eyebrow">Business networking app · Google Play</p>
+          <h3 class="pcard__title">UB Kutumba (Udyami Bharat)</h3>
+          <p class="pcard__desc">A networking and community app that connects entrepreneurs with each other and with business support, government schemes, training and community resources.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>REST APIs</li></ul>
+          <p class="pcard__links"><a class="link" href="https://play.google.com/store/apps/details?id=com.ub.kutumba" target="_blank" rel="noopener noreferrer">View on Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="pcard__art pcard__art--2"><img src="img/icon-codezen.png" alt="" width="64" height="64" style="border-radius:16px"></div>
+        <div class="pcard__body">
+          <p class="eyebrow">Shopping app · Google Play</p>
+          <h3 class="pcard__title">CodeZen E-commerce</h3>
+          <p class="pcard__desc">A demo e-commerce app with a modern design and a smooth shopping experience, showing what a store app for a retail business can look like.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>eCommerce</li><li>Android</li></ul>
+          <p class="pcard__links"><a class="link" href="https://play.google.com/store/apps/details?id=com.codezen.ecommerce.demo" target="_blank" rel="noopener noreferrer">View on Google Play <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg><span class="sr">(opens in a new tab)</span></a></p>
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="pcard__art pcard__art--3"><svg class="ic ic--art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+        <div class="pcard__body">
+          <p class="eyebrow">Religious services app · current project</p>
+          <h3 class="pcard__title">Pooja Booking App</h3>
+          <p class="pcard__desc">An app for booking Hindu rituals and poojas. Devotees choose a pooja and book it online. I build and manage the app.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>Online booking</li><li>REST APIs</li></ul>
+          
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="pcard__art pcard__art--0"><svg class="ic ic--art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></div>
+        <div class="pcard__body">
+          <p class="eyebrow">Custom business software</p>
+          <h3 class="pcard__title">Gold Wholesale ERP</h3>
+          <p class="pcard__desc">An ERP for a gold wholesale business: billing, accounting and GST-compliant e-invoicing, with real-time transactions, financial reports and secure role-based workflows.</p>
+          <ul class="chips" aria-label="Tech stack"><li>ASP.NET</li><li>Angular</li><li>MySQL</li><li>GST e-invoicing</li></ul>
+          
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="pcard__art pcard__art--1"><svg class="ic ic--art" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></div>
+        <div class="pcard__body">
+          <p class="eyebrow">Web and mobile application</p>
+          <h3 class="pcard__title">Help Desk</h3>
+          <p class="pcard__desc">A role-based platform for managing company, client and employee data, with attendance tracking, leave management, task reporting and a real-time operations dashboard.</p>
+          <ul class="chips" aria-label="Tech stack"><li>Flutter</li><li>ASP.NET</li><li>Angular</li><li>MySQL</li></ul>
+          
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="hire">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="kicker">If you hire me</p>
+        <h2>What I can do for your team</h2>
+        <p>From the first screen design to a published app - and the admin panel and API behind it.</p>
+      </div>
+      <ul class="offers">
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+          <h3>Mobile apps</h3>
+          <p>Android and iOS apps from one Flutter codebase, published to Google Play and the App Store.</p>
+        </li>
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+          <h3>Admin panels and dashboards</h3>
+          <p>Next.js, React and TypeScript dashboards that run the business behind an app.</p>
+        </li>
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>
+          <h3>Websites and web apps</h3>
+          <p>Angular, React and Next.js front ends and hosted websites for your business.</p>
+        </li>
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span>
+          <h3>Connect apps to APIs</h3>
+          <p>REST API integration with Node.js and ASP.NET backends, tested with Swagger and Postman.</p>
+        </li>
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></span>
+          <h3>Custom software</h3>
+          <p>ERPs, help desks and internal tools with Node.js or ASP.NET backends and MySQL.</p>
+        </li>
+        <li class="offer">
+          <span class="offer__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Faster, smoother apps</h3>
+          <p>Shorter load times and more responsive UI across production releases.</p>
+        </li>
       </ul>
     </div>
-    <div class="job" style="margin-top:16px">
-      <div class="head">
-        <h3>Freelance Software Developer</h3>
-        <span class="when"><time datetime="2025-08">Aug 2025</time> – Present</span>
+  </section>
+
+  <section class="sec sec--alt" id="experience">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="kicker">Experience</p>
+        <h2>Where I've worked</h2>
+        <p>The full record is in my <a href="John_Britto_Resume.pdf" target="_blank" rel="noopener noreferrer">resume (PDF)</a>.</p>
       </div>
-      <div class="org">Self-employed · Bengaluru</div>
-      <ul>
-        <li>Working with Utrav on its ride-booking platform: the customer app on Google Play and the web admin panel (Next.js, Node.js, MongoDB).</li>
-        <li>Building and managing a pooja booking app where devotees book Hindu rituals and poojas.</li>
-        <li>Taking on mobile app, website and custom software projects for other clients.</li>
-      </ul>
-    </div>
-    <div class="job" style="margin-top:16px">
-      <div class="head">
-        <h3>Software Engineer</h3>
-        <span class="when"><time datetime="2023-02">Feb 2023</time> – <time datetime="2025-08">Aug 2025</time></span>
-      </div>
-      <div class="org">Giri Technologies Pvt Ltd · Chennai, Tamil Nadu</div>
-      <ul>
-        <li>Built and maintained cross-platform Android and iOS apps in Flutter and Dart, including custom widgets and responsive UI.</li>
-        <li>Integrated REST APIs connecting the apps to ASP.NET backend services, keeping data flow between app and server reliable.</li>
-        <li>Reduced load times and improved UI responsiveness across multiple production releases.</li>
-        <li>Delivered end-to-end features from UI to SQL database, working with cross-functional teams through Git and GitHub code reviews.</li>
-      </ul>
+      <ol class="timeline">
+        <li class="tl">
+          <p class="tl__date">Aug 2026 - Present</p>
+          <div class="tl__card">
+            <h3>Software Developer</h3>
+            <p class="tl__org">1US Private Limited <span>· Bengaluru</span></p>
+            <p class="tl__text">Front-end development for U-Trav, a live ride-hailing platform: the Flutter customer app and the Next.js admin panel.</p>
+          </div>
+        </li>
+        <li class="tl">
+          <p class="tl__date">Aug 2025 - Present</p>
+          <div class="tl__card">
+            <h3>Freelance Software Developer</h3>
+            <p class="tl__org">Self-employed <span>· Bengaluru</span></p>
+            <p class="tl__text">Utrav&#39;s customer app and admin panel, a pooja booking app, and mobile, web and custom software for other clients.</p>
+          </div>
+        </li>
+        <li class="tl">
+          <p class="tl__date">Feb 2023 - Aug 2025</p>
+          <div class="tl__card">
+            <h3>Software Engineer</h3>
+            <p class="tl__org">Giri Technologies Pvt Ltd <span>· Chennai</span></p>
+            <p class="tl__text">Built and maintained cross-platform Flutter apps on ASP.NET backends, and cut load times across production releases.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section id="skills">
-    <h2>Technical skills</h2>
-    <p class="sub">&nbsp;</p>
-    <div class="skills">
-      <div class="card"><h3>Mobile development</h3><ul class="chips"><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>Custom widgets</li><li>Responsive UI/UX</li></ul></div>
-      <div class="card"><h3>Backend &amp; web</h3><ul class="chips"><li>Node.js</li><li>REST API design</li><li>ASP.NET</li><li>Next.js</li><li>React</li><li>Angular</li><li>MySQL</li><li>MongoDB</li></ul></div>
-      <div class="card"><h3>Tools &amp; practices</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>Swagger</li><li>Postman</li><li>API integration</li><li>Performance optimisation</li></ul></div>
-      <div class="card"><h3>Deployment</h3><ul class="chips"><li>Google Play Store</li><li>Web hosting</li></ul></div>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <p class="sub">&nbsp;</p>
-    <div class="edu">
-      <div class="row"><div><b>Bachelor of Computer Applications (BCA)</b><br><span>Sacred Heart College (Autonomous)</span></div><span><time datetime="2019">2019</time> – <time datetime="2022">2022</time></span></div>
-      <div class="row"><div><b>Cloud Logic Certification</b><br><span>Cloud Logic</span></div></div>
-      <div class="row"><div><b>Certification: Software Testing &amp; Core Java</b><br><span>Certificate ID: BTECFT-039025</span></div></div>
-      <div class="row"><div><b>HSC &amp; SSLC</b><br><span>Don Bosco Hr. Sec. School</span></div><span>2019 · 2017</span></div>
-    </div>
-  </section>
-
-  <section id="contact" style="border-top:none">
-    <div class="contact">
-      <h2>Have a project in mind?</h2>
-      <p style="margin:0">If your business needs a mobile app, website or custom software, let's talk about your requirements.</p>
-      <div class="btns">
-        <a class="btn primary" href="mailto:johnbritto7322@gmail.com?subject=Project%20enquiry">johnbritto7322@gmail.com</a>
-        <a class="btn" href="https://wa.me/918553117729" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a class="btn" href="tel:+918553117729">+91 85531 17729</a>
-        <a class="btn" href="https://github.com/JohnBritto73" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <section class="sec" id="skills">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="kicker">Skills</p>
+        <h2>My toolkit</h2>
+      </div>
+      <div class="skgrid">
+        <div class="sk">
+          <h3>Mobile development</h3>
+          <ul class="chips chips--soft"><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>custom widgets</li><li>responsive UI/UX</li></ul>
+        </div>
+        <div class="sk">
+          <h3>Frontend and web</h3>
+          <ul class="chips chips--soft"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Angular</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="sk">
+          <h3>Backend and databases</h3>
+          <ul class="chips chips--soft"><li>Node.js</li><li>ASP.NET</li><li>REST API design and integration</li><li>MongoDB</li><li>MySQL</li><li>SQL</li></ul>
+        </div>
+        <div class="sk">
+          <h3>Tools and deployment</h3>
+          <ul class="chips chips--soft"><li>Git</li><li>GitHub</li><li>Swagger</li><li>Postman</li><li>Google Play Console</li><li>App Store releases</li><li>web hosting</li></ul>
+        </div>
+      </div>
+      <div class="creds">
+        
+        <div class="cred">
+          <span class="cred__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+          <h3>Education</h3>
+          <ul><li>Bachelor of Computer Applications (BCA) - Sacred Heart College (Autonomous), 2019 - 2022</li><li>HSC and SSLC - Don Bosco Hr. Sec. School, 2019 and 2017</li></ul>
+        </div>
+        
+        <div class="cred">
+          <span class="cred__ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span>
+          <h3>Certifications</h3>
+          <ul><li>Cloud Logic Certification - Cloud Logic</li><li>Software Testing and Core Java - Certificate ID BTECFT-039025</li></ul>
+        </div>
+        
       </div>
     </div>
   </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <p class="kicker">Contact</p>
+        <h2>Have a product to build or a team to join?<br><em>Let's talk.</em></h2>
+        <p>Have a mobile app, website or custom software in mind? Tell me about it.</p>
+        <div class="cta__row">
+          <a class="btn btn--solid btn--lg" href="mailto:johnbritto7322@gmail.com"><svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> johnbritto7322@gmail.com</a>
+          <a class="btn btn--ghost btn--lg" href="tel:+918553117729"><svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91 85531 17729</a>
+        </div>
+        <div class="cta__row cta__row--small">
+          
+          <a class="link" href="https://github.com/JohnBritto73" target="_blank" rel="noopener noreferrer">GitHub <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span class="sr">(opens in a new tab)</span></a>
+          <a class="link" href="John_Britto_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF) <svg class="ic ic--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span class="sr">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<footer>© 2026 John Britto · Bengaluru, India</footer>
+<footer class="foot">
+  <div class="wrap foot__row">
+    <p>© 2026 John Britto · Bengaluru, Karnataka, India</p>
+    <p>Last updated 2 December 2026</p>
+  </div>
+</footer>
+<script>
+// Phone carousels: arrows and dots. Swiping works without this (CSS scroll-snap).
+document.querySelectorAll('[data-carousel]').forEach(function (box) {
+  var track = box.querySelector('.slides'); var dots = box.querySelectorAll('.dots i');
+  if (!track || !dots.length) return;
+  function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+  box.querySelectorAll('.arrow').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var n = Math.max(0, Math.min(dots.length - 1, idx() + Number(b.dataset.dir)));
+      track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
+    });
+  });
+  track.addEventListener('scroll', function () { var n = idx(); dots.forEach(function (d, k) { d.className = k === n ? 'on' : ''; }); }, { passive: true });
+});
+</script>
 </body>
 </html>
